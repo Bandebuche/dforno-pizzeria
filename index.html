@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dforno Pizzeria — Wood-Fired Neapolitan Pizza · Nandanvan, Nagpur</title>
+  <meta name="description" content="Dforno Pizzeria in Nandanvan, Nagpur serves 100% vegetarian wood-fired Neapolitan sourdough pizzas, mushroom truffle & burrata specials, garlic breads, pastas, and mocktails. Open daily 5 PM – 11 PM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky 2-Tier Pure-Black Header (Pizza Pie Cafe Design & Structure) -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-lockup" id="brandHomeBtn" aria-label="Dforno Pizzeria Home">
+        <svg class="brand-pizza-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="32" cy="32" r="29" stroke="#FFFFFF" stroke-width="2.2"/>
+          <circle cx="32" cy="32" r="23" stroke="#FFFFFF" stroke-width="1.5"/>
+          <line x1="32" y1="9" x2="32" y2="55" stroke="#FFFFFF" stroke-width="1.5"/>
+          <line x1="9" y1="32" x2="55" y2="32" stroke="#FFFFFF" stroke-width="1.5"/>
+          <line x1="15.7" y1="15.7" x2="48.3" y2="48.3" stroke="#FFFFFF" stroke-width="1.5"/>
+          <line x1="48.3" y1="15.7" x2="15.7" y2="48.3" stroke="#FFFFFF" stroke-width="1.5"/>
+          <circle cx="24" cy="20" r="2.2" fill="#E32329"/>
+          <circle cx="40" cy="21" r="2.2" fill="#69C6E7"/>
+          <circle cx="42" cy="39" r="2.2" fill="#E32329"/>
+          <circle cx="22" cy="40" r="2.2" fill="#F5ECC3"/>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="word-red">D</span><span class="word-cyan">Forno</span><span class="word-cream">Pizzeria</span>
+        </span>
+      </a>
+
+      <div class="header-right">
+        <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+          <button type="button" class="nav-link" data-view="menus" id="navMenuBtn">MENU</button>
+          <a href="#story" class="nav-link" data-home-jump="story">OUR STORY</a>
+          <a href="#locations" class="nav-link" data-home-jump="locations">LOCATIONS</a>
+          <button type="button" class="nav-link" id="navHalfBtn">HALF &amp; HALF</button>
+          <a href="#reviews" class="nav-link" data-home-jump="reviews">REVIEWS</a>
+          <a href="#reserve" class="nav-link" data-home-jump="reserve">RESERVE</a>
+          <a href="tel:+918010524775" class="nav-link">CALL US</a>
+          <button type="button" class="nav-link" id="navTrayLink">TRAY (<span id="navTrayCount">0</span>)</button>
+        </nav>
+
+        <div class="header-cta-row">
+          <a href="https://www.swiggy.com/search?query=Dforno+Pizzeria+Nagpur" target="_blank" rel="noopener" class="pill-btn pill-red pill-delivery">
+            DELIVERY BY SWIGGY &amp; ZOMATO
+          </a>
+          <button type="button" class="pill-btn pill-red" id="openCartBtn">
+            ORDER TRAY <span class="tray-count" id="cartCount">0</span>
+          </button>
+          <button type="button" class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Toggle Menu">☰</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HOME VIEW (Matching pizzapiecafe.co Landing Page) -->
+    <div id="homeView" class="view-panel">
+      <!-- 1. Full-Bleed Overhead Tabletop Hero Banner -->
+      <section class="hero-banner" aria-label="Dforno Pizzeria Wood-Fired Pizzas">
+        <img src="assets/hero-flatlay.jpg" alt="Two authentic wood-fired vegetarian Neapolitan pizzas on a speckled tabletop at Dforno Pizzeria">
+      </section>
+
+      <!-- 2. 4x2 Photo & Geometric Ordering Action Mosaic Grid -->
+      <section class="mosaic-section" aria-label="Quick Actions and Food Showcase">
+        <div class="mosaic-grid">
+          <div class="mosaic-tile mosaic-photo">
+            <img src="assets/specialty-pizzas.jpg" alt="Mushroom Truffle and Burrata Neapolitan Pizzas">
+          </div>
+          <div class="mosaic-tile mosaic-photo">
+            <img src="assets/wood-oven.jpg" alt="Wood-fired brick pizza oven with live flames">
+          </div>
+          <button type="button" class="mosaic-tile mosaic-action" id="mosaicDeliveryBtn">
+            <span class="geo-square">ORDER<br>DELIVERY</span>
+          </button>
+          <div class="mosaic-tile mosaic-photo">
+            <img src="assets/sides-pasta.jpg" alt="House basil pesto pasta, garlic focaccia, and citrus spritz">
+          </div>
+
+          <div class="mosaic-tile mosaic-photo">
+            <img src="assets/hero-margherita.jpg" alt="Blistered leopard-spotted Margherita Neapolitan sourdough pizza">
+          </div>
+          <button type="button" class="mosaic-tile mosaic-icon-tile" id="mosaicHalfBtn" title="Customize Half & Half Pizza" aria-label="Customize Half and Half Pizza">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="42" stroke="#69C6E7" stroke-width="3"/>
+              <circle cx="50" cy="50" r="34" stroke="#69C6E7" stroke-width="2"/>
+              <line x1="50" y1="16" x2="50" y2="84" stroke="#69C6E7" stroke-width="2"/>
+              <line x1="16" y1="50" x2="84" y2="50" stroke="#69C6E7" stroke-width="2"/>
+              <line x1="26" y1="26" x2="74" y2="74" stroke="#69C6E7" stroke-width="2"/>
+              <line x1="74" y1="26" x2="26" y2="74" stroke="#69C6E7" stroke-width="2"/>
+              <circle cx="38" cy="30" r="3.5" stroke="#69C6E7" stroke-width="2"/>
+              <circle cx="63" cy="32" r="3.5" stroke="#69C6E7" stroke-width="2"/>
+              <circle cx="66" cy="62" r="3.5" stroke="#69C6E7" stroke-width="2"/>
+              <circle cx="36" cy="64" r="3.5" stroke="#69C6E7" stroke-width="2"/>
+            </svg>
+          </button>
+          <div class="mosaic-tile mosaic-photo">
+            <img src="assets/story-kitchen.jpg" alt="Hand-stretched 48-hour sourdough pizza dough">
+          </div>
+          <button type="button" class="mosaic-tile mosaic-action" id="mosaicPickupBtn">
+            <span class="geo-circle">PICK UP</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3. Specialty Pizzas 4-Column Editorial Grid -->
+      <section class="specialty-section" aria-label="Specialty Pizzas">
+        <div class="container">
+          <div class="specialty-header">
+            <h2 class="heading-red-condensed">SPECIALTY PIZZAS</h2>
+            <button type="button" class="pill-btn pill-red" id="openFullMenuBtn">THE FULL MENU</button>
+          </div>
+
+          <div class="specialty-grid">
+            <article class="specialty-col">
+              <div>
+                <h3>CLASSIC<br>MARGHERITA</h3>
+                <div class="specialty-cutout">
+                  <img src="assets/cutout-margherita.jpg" alt="Classic Margherita Neapolitan Pizza">
+                </div>
+                <p>48-hour fermented sourdough crust topped with classic San Marzano tomato sauce, fresh fior di latte mozzarella, sweet garden basil, aged parmesan, and extra virgin olive oil.</p>
+              </div>
+              <div class="specialty-foot">
+                <span>₹419 · PURE VEG</span>
+                <button type="button" class="text-action-btn" data-add="margherita">+ ADD</button>
+              </div>
+            </article>
+
+            <article class="specialty-col">
+              <div>
+                <h3>MUSHROOM<br>TRUFFLE</h3>
+                <div class="specialty-cutout">
+                  <img src="assets/cutout-truffle-burrata.jpg" alt="Mushroom Truffle Neapolitan Pizza">
+                </div>
+                <p>Silky house béchamel, molten fresh mozzarella, wood-sautéed wild mushrooms, aromatic white truffle oil, and shaved aged parmesan baked at 450°C.</p>
+              </div>
+              <div class="specialty-foot">
+                <span>₹489 · SIGNATURE</span>
+                <button type="button" class="text-action-btn" data-add="mushroom-truffle">+ ADD</button>
+              </div>
+            </article>
+
+            <article class="specialty-col">
+              <div>
+                <h3>THE<br>POP</h3>
+                <div class="specialty-cutout">
+                  <img src="assets/specialty-pizzas.jpg" alt="The Pop Pesto and Truffle Pizza">
+                </div>
+                <p>San Marzano tomato base, fresh mozzarella, earthy mushrooms, caramelized onions, fresh basil pesto, sundried tomatoes, truffle oil, and whipped ricotta.</p>
+              </div>
+              <div class="specialty-foot">
+                <span>₹519 · HOUSE HIT</span>
+                <button type="button" class="text-action-btn" data-add="the-pop">+ ADD</button>
+              </div>
+            </article>
+
+            <article class="specialty-col">
+              <div>
+                <h3>BURRATA<br>SPECIAL</h3>
+                <div class="specialty-cutout">
+                  <img src="assets/hero-margherita.jpg" alt="Burrata Cheese Neapolitan Pizza">
+                </div>
+                <p>Leopard-spotted blistered sourdough base crowned with a whole creamy burrata ball, blistered cherry tomatoes, and cold-pressed basil pesto drizzle.</p>
+              </div>
+              <div class="specialty-foot">
+                <span>₹549 · BESTSELLER</span>
+                <button type="button" class="text-action-btn" data-add="burrata-special">+ ADD</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Full-Bleed Oven Divider -->
+      <section class="culture-divider" aria-label="Wood-Fired Oven at Work">
+        <img src="assets/wood-oven.jpg" alt="Pizzaiolo sliding sourdough Neapolitan pizza into glowing wood-fired brick oven">
+      </section>
+
+      <!-- 5. Brand Story Split ("WE DO PIZZA RIGHT") -->
+      <section class="story-section" id="story">
+        <div class="container story-grid">
+          <div class="story-photo">
+            <img src="assets/story-kitchen.jpg" alt="Dforno Pizzeria chef stretching fresh 48-hour sourdough pizza dough">
+          </div>
+          <div class="story-copy">
+            <h2 class="story-heading-cyan">WE DO<br>PIZZA RIGHT</h2>
+            <p>
+              At Dforno Pizzeria in Nandanvan, Nagpur, every pie begins two days before dinner service. Our 48-hour cold-fermented sourdough is hand-stretched to preserve an airy cornicione and baked over live flame at 450°C for signature leopard spotting.
+            </p>
+            <p>
+              Rated 4.5 ★ across 320+ local reviews and proudly 100% pure vegetarian, we pair authentic Neapolitan classics—from whole creamy Burrata and Mushroom Truffle to ghost-pepper Hot Margherita—with loaded stuffed garlic breads, house pesto pastas, and Basil &amp; Lime mocktails.
+            </p>
+            <div class="story-cta-wrap">
+              <button type="button" class="pill-btn pill-red" id="storyMenuBtn">EXPLORE FULL MENU</button>
+              <a href="#reserve" class="pill-btn pill-red">RESERVE A TABLE</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Locations & Photo Collage ("SWING BY AND GRAB YOUR SLICE!") -->
+      <section class="locations-section" id="locations">
+        <div class="container">
+          <h2 class="locations-heading">SWING BY AND GRAB YOUR SLICE!</h2>
+
+          <div class="locations-3col">
+            <div class="pill-stack">
+              <a href="https://maps.google.com/?q=Dforno+Pizzeria+Nandanvan+Road+opposite+SBI+Bank+Nagpur+440024" target="_blank" rel="noopener" class="pill-btn pill-cyan">NANDANVAN RD</a>
+              <a href="https://maps.google.com/?q=Dforno+Pizzeria+Nandanvan+Road+opposite+SBI+Bank+Nagpur+440024" target="_blank" rel="noopener" class="pill-btn pill-cyan">OPP. SBI BANK</a>
+              <a href="https://maps.google.com/?q=Dforno+Pizzeria+Nandanvan+Road+opposite+SBI+Bank+Nagpur+440024" target="_blank" rel="noopener" class="pill-btn pill-cyan">AASHIRWAD COMPLEX</a>
+              <a href="#reserve" class="pill-btn pill-cyan" id="liveHoursPill">MON–SUN: 5–11 PM</a>
+              <a href="#reviews" class="pill-btn pill-cyan">4.5 ★ (320+ REVIEWS)</a>
+              <button type="button" class="pill-btn pill-cyan" data-jump-menu="all">100% VEGETARIAN</button>
+            </div>
+
+            <div class="collage-stage">
+              <img class="collage-photo collage-left" src="assets/hero-margherita.jpg" alt="Wood-fired Margherita slice">
+              <img class="collage-photo collage-right" src="assets/specialty-pizzas.jpg" alt="Mushroom Truffle and Burrata pizzas">
+              <img class="collage-photo collage-front" src="assets/sides-pasta.jpg" alt="Stuffed garlic bread and pesto pasta at Dforno">
+            </div>
+
+            <div class="pill-stack">
+              <a href="tel:+918010524775" class="pill-btn pill-cyan">CALL +91 80105 24775</a>
+              <a href="https://maps.google.com/?q=Dforno+Pizzeria+Nandanvan+Road+opposite+SBI+Bank+Nagpur+440024" target="_blank" rel="noopener" class="pill-btn pill-cyan">GOOGLE MAPS</a>
+              <a href="#reserve" class="pill-btn pill-cyan">RESERVE A TABLE</a>
+              <a href="https://www.swiggy.com/search?query=Dforno+Pizzeria+Nagpur" target="_blank" rel="noopener" class="pill-btn pill-cyan">ORDER ON SWIGGY</a>
+              <button type="button" class="pill-btn pill-cyan" id="locHalfBtn">HALF &amp; HALF · ₹499</button>
+              <button type="button" class="pill-btn pill-cyan" data-jump-menu="pizzas">COMFORT ₹400–600</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Reviews & Evening Table Reservation -->
+      <section class="visit-reserve-section" id="reserve">
+        <div class="container visit-reserve-grid">
+          <div id="reviews">
+            <h2 class="section-sub-cyan">4.5 ★ NAGPUR FAVORITE (320+ REVIEWS)</h2>
+            <div class="review-editorial-list">
+              <article class="review-editorial-item">
+                <strong>Aarav M. · Google Review · Dine-in</strong>
+                <p>“Finally an authentic Neapolitan sourdough crust in Nandanvan! The Mushroom Truffle and Burrata pizza have that true wood-fired char without feeling heavy.”</p>
+              </article>
+              <article class="review-editorial-item">
+                <strong>Sneha K. · Google Review · Evening Visit</strong>
+                <p>“Do not skip the Mushroom Loaded Stuffed Garlic Bread and the Basil &amp; Lime cooler. Half-and-half pizza option makes it super easy when visiting with friends.”</p>
+              </article>
+              <article class="review-editorial-item">
+                <strong>Rohan D. · Google Review · Takeaway</strong>
+                <p>“Great pure-veg Italian menu in the ₹400–600 range. Hot Margherita brings real spice, and The Pop with sundried tomatoes and ricotta is unbeatable.”</p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="section-sub-cyan">RESERVE YOUR EVENING TABLE</h2>
+            <form id="reserveForm" class="reserve-form">
+              <div class="field">
+                <label for="guestName">Your Name</label>
+                <input id="guestName" type="text" required placeholder="e.g., Ananya Sharma">
+              </div>
+              <div class="field">
+                <label for="guestPhone">Phone Number</label>
+                <input id="guestPhone" type="tel" required placeholder="+91 98XXX XXXXX">
+              </div>
+              <div class="field">
+                <label for="reserveDate">Date</label>
+                <input id="reserveDate" type="date" required>
+              </div>
+              <div class="field">
+                <label for="reserveSlot">Evening Slot (5–11 PM)</label>
+                <select id="reserveSlot">
+                  <option value="5:30 PM">5:30 PM (Early Bake)</option>
+                  <option value="6:30 PM">6:30 PM</option>
+                  <option value="7:30 PM" selected>7:30 PM (Peak Evening)</option>
+                  <option value="8:30 PM">8:30 PM</option>
+                  <option value="9:30 PM">9:30 PM</option>
+                  <option value="10:15 PM">10:15 PM (Late Slice)</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="guestCount">Party Size</label>
+                <select id="guestCount">
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4" selected>4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8+">8+ Group Table</option>
+                </select>
+              </div>
+              <div class="field full">
+                <button class="pill-btn pill-red" type="submit" style="width: 100%; padding: 0.78rem;">REQUEST TABLE BOOKING</button>
+              </div>
+            </form>
+            <div class="reserve-status" id="reserveStatus" role="status"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- FULL MENU VIEW (Matching pizzapiecafe.co/menus Structure) -->
+    <div id="menusView" class="view-panel menus-view hidden">
+      <div class="container">
+        <div class="menu-view-topbar">
+          <button type="button" class="pill-btn pill-red" id="backHomeBtn">← BACK TO HOME</button>
+          <div class="menu-filter-bar" role="tablist" aria-label="Menu Category Filters">
+            <button type="button" class="menu-filter-pill active" data-filter="all">ALL ITEMS (15)</button>
+            <button type="button" class="menu-filter-pill" data-filter="pizzas">THE PIZZAS (8)</button>
+            <button type="button" class="menu-filter-pill" data-filter="breads">GARLIC BREADS (3)</button>
+            <button type="button" class="menu-filter-pill" data-filter="pastas">PASTA BAR (2)</button>
+            <button type="button" class="menu-filter-pill" data-filter="beverages">MOCKTAILS (2)</button>
+          </div>
+          <button type="button" class="pill-btn pill-red" id="menuHalfBtn">CUSTOMIZE HALF &amp; HALF · ₹499</button>
+        </div>
+
+        <div class="cyan-banner">
+          <h2>DINE-IN HOURS &amp; HIGHLIGHTS</h2>
+        </div>
+
+        <div class="pricing-matrix">
+          <div class="matrix-cell">
+            <h3>EVENING SERVICE</h3>
+            <p>Monday – Sunday: 5:00 PM – 11:00 PM<br>Fresh 48-hr sourdough baked live</p>
+          </div>
+          <div class="matrix-cell">
+            <h3>COMFORT DINING</h3>
+            <p>Average for Two: ₹400 – ₹600<br>100% Pure Vegetarian Kitchen</p>
+          </div>
+          <div class="matrix-cell">
+            <h3>HALF &amp; HALF PIE</h3>
+            <p>Any 2 Neapolitan Halves: ₹499<br>12" Wood-Fired Sourdough Crust</p>
+          </div>
+          <div class="matrix-cell">
+            <h3>LOCATION</h3>
+            <p>Shop No. 4, Aashirwad Complex<br>Opposite SBI Bank, Nandanvan Rd</p>
+          </div>
+          <div class="matrix-cell">
+            <h3>GUEST RATING</h3>
+            <p>4.5 ★ across 320+ Google Reviews<br>Nandanvan's standout Neapolitan spot</p>
+          </div>
+          <div class="matrix-cell">
+            <h3>ORDER &amp; PICKUP</h3>
+            <p>Call / WhatsApp: +91 80105 24775<br>Dine-in, Takeaway, Swiggy &amp; Zomato</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="menuSectionsContainer" class="container"></div>
+    </div>
+  </main>
+
+  <!-- Pure Black Red-Ruled Footer (Matching pizzapiecafe.co Footer) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <button type="button" data-view="menus">MENU</button>
+          <a href="#story" data-home-jump="story">OUR STORY</a>
+          <a href="#locations" data-home-jump="locations">LOCATIONS</a>
+          <button type="button" id="footerHalfBtn">HALF &amp; HALF</button>
+          <a href="#reviews" data-home-jump="reviews">REVIEWS</a>
+          <a href="#reserve" data-home-jump="reserve">RESERVE A TABLE</a>
+        </div>
+
+        <div class="footer-col">
+          <a href="https://maps.google.com/?q=Dforno+Pizzeria+Nandanvan+Road+opposite+SBI+Bank+Nagpur+440024" target="_blank" rel="noopener">GOOGLE MAPS</a>
+          <a href="https://www.swiggy.com/search?query=Dforno+Pizzeria+Nagpur" target="_blank" rel="noopener">SWIGGY</a>
+          <a href="https://www.zomato.com/nagpur" target="_blank" rel="noopener">ZOMATO</a>
+          <a href="tel:+918010524775">+91 80105 24775</a>
+        </div>
+
+        <div class="footer-address">
+          <strong>DFORNO PIZZERIA · NANDANVAN</strong><br>
+          Shop No. 4, Aashirwad Complex (Akshay Bhavan)<br>
+          Juni Shukrawari Layout, Opposite SBI Bank<br>
+          Nandanvan Main Road, Nagpur, Maharashtra 440024<br>
+          Open Daily: 5:00 PM – 11:00 PM
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-meta-links">
+          <span>100% Pure Vegetarian</span>
+          <span>4.5 ★ (320+ Reviews)</span>
+          <a href="tel:+918010524775" class="underline-link">CALL +91 80105 24775</a>
+          <span>Created by - <a href="https://www.instagram.com/sachin_xxiv/" target="_blank" rel="noopener" class="underline-link" style="text-transform: none;">@sachin_xxiv</a></span>
+        </div>
+        <span>© 2026 by DFORNO PIZZERIA.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <aside class="order-drawer" id="orderDrawer" aria-label="Order Tray">
+    <div class="drawer-head">
+      <h3>YOUR ORDER TRAY</h3>
+      <button class="close-btn" type="button" id="closeDrawerBtn" aria-label="Close tray">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Estimated Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <div class="drawer-actions">
+        <button class="pill-btn pill-red" type="button" id="whatsappOrderBtn" style="width: 100%;">SEND ORDER ON WHATSAPP</button>
+        <button class="pill-btn pill-cyan" type="button" id="copyOrderBtn">COPY ORDER SUMMARY</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal" id="halfModal" role="dialog" aria-modal="true" aria-labelledby="halfModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="halfModalTitle">HALF &amp; HALF NEAPOLITAN (₹499)</h3>
+        <button class="close-btn" type="button" id="closeHalfBtn" aria-label="Close customizer">✕</button>
+      </div>
+      <p class="modal-desc">
+        Pick any two 100% vegetarian Neapolitan flavors baked side-by-side on our 12-inch 48-hour sourdough crust.
+      </p>
+      <form id="halfForm" class="reserve-form">
+        <div class="field full">
+          <label for="halfA">First Half</label>
+          <select id="halfA">
+            <option value="Classic Margherita">Classic Margherita</option>
+            <option value="Hot Margherita">Hot Margherita (Ghost Pepper &amp; Feta)</option>
+            <option value="Mushroom Truffle">Mushroom Truffle</option>
+            <option value="The Pop">The Pop (Pesto, Sundried Tomato &amp; Ricotta)</option>
+            <option value="Quattro Formaggi">Quattro Formaggi (4-Cheese)</option>
+            <option value="Smoky Harvest & Pesto">Smoky Harvest &amp; Pesto</option>
+            <option value="Red Flame">Red Flame</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="halfB">Second Half</label>
+          <select id="halfB">
+            <option value="Mushroom Truffle" selected>Mushroom Truffle</option>
+            <option value="Classic Margherita">Classic Margherita</option>
+            <option value="Hot Margherita">Hot Margherita (Ghost Pepper &amp; Feta)</option>
+            <option value="The Pop">The Pop (Pesto, Sundried Tomato &amp; Ricotta)</option>
+            <option value="Quattro Formaggi">Quattro Formaggi (4-Cheese)</option>
+            <option value="Smoky Harvest & Pesto">Smoky Harvest &amp; Pesto</option>
+            <option value="Red Flame">Red Flame</option>
+          </select>
+        </div>
+        <div class="field full">
+          <button class="pill-btn pill-red" type="submit" style="width: 100%; padding: 0.78rem;">ADD HALF &amp; HALF TO TRAY — ₹499</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
