@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dfornopizzeria.cc.cd/sitemap.xml
